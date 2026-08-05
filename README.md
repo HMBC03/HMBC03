@@ -1,11 +1,16 @@
-<h1 align="center">   ✨ Héctor Beltran — Dev  ✨ </h1>  
+<p align="right">
+  <a href="README_EN.md"><img src="https://img.shields.io/badge/English-007ACC?style=for-the-badge&logo=github&logoColor=white" alt="English"/></a>
+  <img src="https://img.shields.io/badge/Español-8E27F5?style=for-the-badge&logo=github&logoColor=white" alt="Español"/>
+</p>
+
+<h1 align="center">   Héctor Beltran — Dev  </h1>  
 
 <p align="center">    
   <img src="https://i.imgur.com/1ZvVkDc.gif&link=false" width="700" alt="Zelda Banner" style="pointer-events: none;"/> 
 </p>
 
 <p align="center">
- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&pause=1000&color=8E27F5&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Backend+%26+Frontend+Expert;Always+Learning+New+Tech&link=false" alt="Typing SVG" />
+ <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&pause=1000&color=8E27F5&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Computer Science;Backend+%26+Frontend+Expert;Always+Learning+New+Tech&link=false" alt="Typing SVG" />
 </p>
 
 ---
@@ -20,17 +25,17 @@
 ## 📊 GitHub Analytics
 
 <p align="center">   
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HMBC03&theme=tokyonight" width="45%"/>   
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=HMBC03&theme=tokyonight" width="45%"/> 
+  <img src="https://github-profile-summary-cards-mirror.vercel.app/api/cards/stats?username=HMBC03&theme=tokyonight" width="45%"/>   
+  <img src="https://github-profile-summary-cards-mirror.vercel.app/api/cards/productive-time?username=HMBC03&theme=tokyonight" width="45%"/> 
 </p>  
 
 <p align="center">   
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HMBC03&theme=tokyonight" width="45%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=HMBC03&theme=tokyonight&hide_border=true" width="45%"/>    
+  <img src="https://github-profile-summary-cards-mirror.vercel.app/api/cards/repos-per-language?username=HMBC03&theme=tokyonight" width="405" height="200"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=HMBC03&theme=tokyonight&hide_border=true" width="405" height="200"/>    
 </p>  
 
 <p align="center">   
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HMBC03&theme=tokyonight" width="90%"/> 
+  <img src="https://github-profile-summary-cards-mirror.vercel.app/api/cards/profile-details?username=HMBC03&theme=tokyonight" width="90%"/> 
 </p>
 
 ---
@@ -135,7 +140,7 @@ const hector = {
   <a href="mailto:HectorMBeltran@proton.me">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>   
-  <a href="https://hectordeveloper.netlify.app/">
+  <a href="https://hectorbeltran.com/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
