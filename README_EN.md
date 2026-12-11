@@ -18,7 +18,7 @@
 - 🎯 Learning **AI, distributed systems and DevOps**   
 - 💡 Committed to writing **clean and scalable code**
 - 🌱 Always exploring new technologies and best practices
-- 🎮 Fan of Zelda and AOE2
+
 ---
 
 
